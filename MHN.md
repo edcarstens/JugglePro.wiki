@@ -15,11 +15,11 @@ MHN+ is a 3D matrix of hand/throw pairs. Instead of allowing only one ball
 to be thrown at a time from a hand, multiple balls are allowed. This adds
 a third dimension to the matrix called multiplex slot. For example, suppose
 you are holding two balls in one hand. Then the MHN+ matrix would be
-[[[ [0,1], [0,1] ]]].
+`[[[ [0,1], [0,1] ]]]`
 If you hold two balls in each hand, another row is used to represent the
 other (right) hand:
-[[[ [0,1], [0,1] ]],
- [[ [1,1], [1,1] ]]]
+`[[[ [0,1], [0,1] ]],`
+ `[[ [1,1], [1,1] ]]]`
 Now suppose you juggle all four balls in a synchronized fountain.
 [[[ [0,2], [0,0] ]],
  [[ [1,2], [1,0] ]]]
