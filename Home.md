@@ -4,4 +4,4 @@ Welcome to the JugglePro wiki!
 
 ***
 
-JugglePro is a juggling pattern viewer base on an extended multi-hand notation called [MHN+](MHN.html).
+JugglePro is a juggling pattern viewer base on an extended multi-hand notation called [MHN+](MHN).
