@@ -1,7 +1,6 @@
-
 ***
 
-A juggling pattern is a periodic (repeating) sequence of throws. JugglePro provides many Pattern methods that can be used to transform the juggling pattern, including site swapping (swapping throws), translations, rotation, extending the period, multiplexing.
+A juggling pattern is a periodic (repeating) sequence of throws. JugglePro provides many Pattern methods that can be used to transform the juggling pattern, including site swapping (swapping throws), translations, rotation, and extending the period.
 
 **States**
 
