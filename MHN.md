@@ -1,5 +1,5 @@
-**MHN+ (Extended Multi-hand Notation)**
 ***
+**MHN (Multi-hand Notation)**
 
 Before MHN+ there was MHN, a 2D matrix of hand/throw pairs. Each row of the matrix is a list of
 throws that a particular hand is to make in the juggling pattern. A column
@@ -10,6 +10,8 @@ time). It is up to the person controlling the hand to make the proper throw
 to make this happen. Accurate throws are crucial to juggling.
 
 ***
+
+**MHN+ (Extended Multi-hand Notation)**
 
 MHN+ is a 3D matrix of hand/throw pairs. Instead of allowing only one ball
 to be thrown at a time from a hand, multiple balls are allowed. This adds
@@ -25,15 +27,20 @@ other (right) hand:
  `[[ [1,1], [1,1] ]]]`
 
 Now suppose you juggle all four balls in a synchronized fountain.
-[[[ [0,2], [0,0] ]],
- [[ [1,2], [1,0] ]]]
+
+`[[[ [0,2], [0,0] ]],`
+ `[[ [1,2], [1,0] ]]]`
+
 The hand/throw pairs with 0 throw-height can be discarded now. That makes
 sense because this is no longer a multiplex pattern, so there should be no
 need for multiplex slots.
-[[[ [0,2] ]],
- [[ [1,2] ]]]
 
-Phases, Rows, and Hands
+`[[[ [0,2] ]],`
+ `[[ [1,2] ]]]`
+
+***
+
+**Phases, Rows, and Hands**
 So what if you juggle four balls in an asynchronous fountain? In this pattern,
 your hands never throw at the same time, they alternate throws. How is this
 going to be notated? We could insert those ugly zero-throw-height pairs if
