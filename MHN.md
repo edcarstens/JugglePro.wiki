@@ -7,7 +7,7 @@ corresponds to a time at which throws occur. The hand/throw pair tells the
 hand the ball's destination for the throw. It specifies the destination hand, which
 could even be the same hand, and the destination time (obviously a future
 time). It is up to the person controlling the hand to make the proper throw
-to make this happen. Accurate throws are crucial to juggling!
+to make this happen. Accurate throws are crucial to successful juggling!
 
 ***
 
@@ -20,8 +20,8 @@ you are holding two balls in one hand. Then the MHN+ matrix would be
 
 `[[[ [0,1], [0,1] ]]]`
 
-If you hold two balls in each hand, another row is used to represent the
-other (right) hand:
+If you hold two balls in each hand, another row may be used to represent the
+other hand:
 
 `[[[ [0,1], [0,1] ]],`
  `[[ [1,1], [1,1] ]]]`
@@ -41,6 +41,7 @@ need for multiplex slots.
 ***
 
 **Phases, Rows, and Hands**
+
 So what if you juggle four balls in an asynchronous fountain? In this pattern,
 your hands never throw at the same time, they alternate throws. How is this
 going to be notated? We could insert those ugly zero-throw-height pairs if
@@ -51,9 +52,11 @@ share the row (alternating each column) and agree on which hand goes first.
 Naturally, the destination hand becomes a function of time as well as
 the row, so it is a bit harder to figure out how to make each throw.
 But look how simple our pattern becomes now!
-[[[ [0,4] ]]]   (with 2 phases)
+
+`[[[ [0,4] ]]]   (with 2 phases)`
+
 Yes, we changed the 2's to a single 4. It would be very hard to juggle this
-pattern with only one hand. Thankfully, God gave us two. 
+pattern with only one hand. Thankfully, God gave us two.
 This is a simple of example of a multi-phase pattern, in this case there are
 two phases, one for each hand. But if you juggle with someone else, you now
 have four hands and could have four phases.  Or, if you like you can have
