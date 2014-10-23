@@ -80,8 +80,9 @@ But look how simple our pattern becomes now!
 
 Yes, we changed the 2's to a single 4. It would be very hard to juggle this
 pattern with only one hand. Thankfully, God gave us two.
-This is a simple of example of a multi-phase pattern, in this case there are
-two phases, one for each hand. But if you juggle with someone else, you now
-have four hands and could have four phases.  Or, if you like you can have
-three phases. You just have to agree on an order and then figure out where
-each throw must go to execute the pattern. Oh, the possibilities!
+This is a simple example of a multi-phase pattern, in this case there are
+two phases, one for each hand. But if you juggle with someone else, the two
+of you now have a total of four hands and could have four phases.  Or, if
+you like you can have three phases. You just have to agree on an order and
+then figure out where each throw must go to execute the pattern.
+Oh, the possibilities!
