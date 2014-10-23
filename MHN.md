@@ -24,11 +24,13 @@ If you hold two balls in each hand, another row may be used to represent the
 other hand:
 
 `[[[ [0,1], [0,1] ]],`
+
  `[[ [1,1], [1,1] ]]]`
 
 Now suppose you juggle all four balls in a synchronized fountain.
 
 `[[[ [0,2], [0,0] ]],`
+
  `[[ [1,2], [1,0] ]]]`
 
 The hand/throw pairs with 0 throw-height can be discarded now. That makes
@@ -36,6 +38,7 @@ sense because this is no longer a multiplex pattern, so there should be no
 need for multiplex slots.
 
 `[[[ [0,2] ]],`
+
  `[[ [1,2] ]]]`
 
 ***
