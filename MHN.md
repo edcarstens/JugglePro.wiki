@@ -61,6 +61,8 @@ integers for rows, but may convert rows to letters when showing MHN+ to us human
 
 `[[ A2 ]]]`
 
+***
+
 **Phases, Rows, and Hands**
 
 So what if you juggle four balls in an asynchronous fountain? In this pattern,
