@@ -20,8 +20,8 @@ you are holding two balls in one hand. Then the MHN+ matrix would be
 
 `[[[ [0,1], [0,1] ]]]`
 
-If you hold two balls in each hand, another row may be used to represent the
-other hand:
+We are equating row0 with your hand here. If you hold two balls in each hand,
+another row (row1) may be used to represent the other hand:
 
 `[[[ [0,1], [0,1] ]],`
 
@@ -40,6 +40,14 @@ need for multiplex slots.
 `[[[ [0,2] ]],`
 
  `[[ [1,2] ]]]`
+
+So far each hand is juggling two balls and always throwing to itself. Let's
+swap the throws so that your right hand throws to your left, and your left
+to your right.
+
+`[[[ [1,2] ]],`
+
+`[[ [0,2] ]]]`
 
 ***
 
