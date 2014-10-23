@@ -51,6 +51,16 @@ to your right.
 
 ***
 
+Simplified MHN+
+
+The previous pattern can be simplified by replacing row numbers with letters (A,B,C,..).
+This is more readable for us humans, but not so much for computers. JugglePro uses
+integers for rows, but may convert rows to letters when showing MHN+ to us humans.
+
+[[[ B2 ]],
+
+[[ A2 ]]]
+
 **Phases, Rows, and Hands**
 
 So what if you juggle four balls in an asynchronous fountain? In this pattern,
