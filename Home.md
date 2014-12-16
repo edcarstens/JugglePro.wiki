@@ -8,3 +8,6 @@ JugglePro is a [juggling pattern](Pattern) viewer based on an extended multi-han
 
 JugglePro is still under construction. The GUI as it is now is pretty crude; it allows you to make changes to a pattern, pause and resume the animation. It really is 3D capable, but I need to add more buttons and sliders to be able to control the viewing angle and zoom factor.
 
+I welcome Javascript programmers willing to devote some time to this project. I am in the process of assigning JPRO points to each issue or bug that needs attention. Please let me know if you are interested.
+
+
