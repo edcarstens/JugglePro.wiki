@@ -4,7 +4,7 @@ A juggling pattern is a periodic (repeating) sequence of throws. JugglePro provi
 
 **States**
 
-JugglePro has the capability of calculating a juggling pattern's entry/exit state. Because the pattern is periodic, the entry state is identical to the exit state. Then there is a method that calculates a minimal transition throw sequence needed to go from one state to another state having the same number of balls and rows. For example, this can be used to create a startup sequence for an excited state pattern.
+JugglePro has the capability of calculating a juggling pattern's entry or exit state. Because the pattern is periodic, the entry state is identical to the exit state. A method calculates a minimal transition throw sequence needed to go from one state to another state having the same number of balls and rows. This can be used to create a start-up and ending sequences for transitioning between ground-state and excited-state patterns.
 
 **Routines**
 
